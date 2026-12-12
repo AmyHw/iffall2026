@@ -1,0 +1,159 @@
+html, body{
+    font-family: 'Archivo Narrow', sans-serif;
+    font-weight: normal;
+    font-style: normal;
+
+    margin: 0;
+    padding: 0;
+}
+
+
+h1{
+    font-size: 80px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom:0;
+}
+
+h2{
+    text-align: center;
+    font-size: 30px;
+    margin-top: -0.1rem;
+}
+
+h3{
+    font-size: 40px;
+    text-align: center;
+    margin: 36px auto;
+}
+
+h4{
+    font-size: 20px;
+    margin: 0;
+}
+
+.text{
+    width: 960px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.intro{
+    background-image: url("../table.jpg");
+    background-size: cover;
+    padding: 6rem 0 9.5rem;
+}
+
+.intro h1, .intro h2{
+    color:rgb(255, 255, 255)
+}
+
+.introtext{
+    text-align: center;
+    margin: 0;
+}
+
+.lorum, .photosection, .outro{
+    background-color: rgb(200 240 240);
+    padding-top:0.2rem;
+    padding-bottom: 2.6rem;
+}
+
+.lorum{
+    background-color: rgb(62, 61, 58);
+}
+
+.photosection{
+    background-color: rgb(223, 222, 211);
+}
+
+.photosection h3{
+    margin-bottom: 32px;
+}
+
+.photogrid{
+    display: grid;
+    grid-template-columns: 480px 480px;
+    align-items: center;
+    width: 960px;
+}
+
+.photo{
+    display: flex;
+    width: 450px;
+    margin-bottom: 25px;
+}
+
+.photo h4{
+    margin-bottom: 9px;
+}
+
+.photo img{
+    width: 200px;
+    height: 150px;
+    margin-right: 11px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+p{
+    font-size: 18px;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.caption p{
+    margin: 0;
+    color:rgb(125, 120, 73);
+}
+
+.lorum p{
+    margin: 0 0 15px 0;
+    color:rgb(223, 222, 211);
+}
+
+.lorum h3{
+    color:rgb(202, 173, 66);
+}
+
+
+#chicken{
+    width: 400px;
+    height: 300px;
+    object-fit: cover;
+    float: right;
+    margin: 0 0 30px 40px;
+    border: 0.5px solid white;
+}
+
+.outro{
+    text-align: center;
+    background-color: rgb(143, 117, 23);
+    padding-bottom: 100px;
+}
+
+.outro h3{
+    margin-bottom: 33px;
+    color: rgb(223, 222, 211);
+}
+
+.outro p{
+    font-size: 25px;
+    color: rgb(223, 222, 211)
+}
+
+.outropar{
+    width: 700px;
+    padding: 0 5px;
+    margin: auto;
+}
+
+footer{
+    background-color: rgb(62, 61, 58);
+    color: rgb(223, 222, 211);
+    padding: 43px 0 80px 80px;
+}
+
+footer p{
+    margin: 0;
+}
